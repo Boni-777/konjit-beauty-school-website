@@ -1,0 +1,39 @@
+.site-header{position:sticky;top:0}
+.nav-menu{display:flex;align-items:center}
+.menu-toggle{display:none}
+.nav-menu nav a[aria-current=page]:not(.register-link):after{width:100%}
+.nav-menu nav .register-link[aria-current=page]{background:var(--plum);color:white}
+.logo-crop{width:52px;height:58px;position:relative;display:block;overflow:hidden;flex:none;background:var(--plum)}
+.brand-logo{position:absolute!important;max-width:none;width:132px;height:132px;object-fit:cover;left:-40px;top:-22px;background:var(--plum)}
+.course-card-makeup{background-image:url('https://images.pexels.com/photos/31443956/pexels-photo-31443956.jpeg?auto=compress&cs=tinysrgb&w=1000')}
+.course-card-skin{background-image:url('https://images.pexels.com/photos/37273221/pexels-photo-37273221.jpeg?auto=compress&cs=tinysrgb&w=900')}
+.course-card-hair{background-image:url('/images/braid-bridal.jfif')}
+.course-card-nails{background-image:url('https://images.pexels.com/photos/18112334/pexels-photo-18112334.jpeg?auto=compress&cs=tinysrgb&w=900')}
+.course-card-lashes{background-image:url('https://images.pexels.com/photos/5128224/pexels-photo-5128224.jpeg?auto=compress&cs=tinysrgb&w=900')}
+.course-card-business{background-image:url('https://images.pexels.com/photos/6684151/pexels-photo-6684151.jpeg?auto=compress&cs=tinysrgb&w=900')}
+.course-card-nails{background-image:url('/images/salon-3.jfif');background-position:center 16%}
+.hair-course-images{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.hair-course-images img{width:100%;height:100%;min-width:0;object-fit:cover}
+.floating-actions{position:fixed;z-index:20;right:22px;bottom:22px;display:flex;align-items:center;gap:9px}
+.floating-enquire,.floating-top{height:46px;border:1px solid var(--gold);background:var(--plum);color:#fffaf7;display:flex;align-items:center;justify-content:center;box-shadow:0 7px 22px rgba(42,14,26,.22)}
+.floating-enquire{gap:9px;padding:0 16px;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.floating-top{width:46px;border-radius:50%;color:var(--champagne)}
+.floating-actions button{cursor:pointer}
+.floating-enquire:hover,.floating-top:hover{background:#421927}
+.floating-enquire{animation:gentleFloat 4.2s ease-in-out infinite}
+.motion-ready{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.65,.3,1)}
+.motion-ready.motion-visible{opacity:1;transform:translateY(0)}
+.course-card,.gallery-item,.shop-card{transition:transform .35s ease,box-shadow .35s ease}
+.course-card:hover,.gallery-item:hover,.shop-card:hover{transform:translateY(-5px);box-shadow:0 16px 28px rgba(42,14,26,.14)}
+.gallery-item img{animation:galleryReveal .85s cubic-bezier(.2,.65,.3,1) both}
+.gallery-controls{display:flex;align-items:center;justify-content:center;gap:14px;margin:24px auto 32px;color:var(--champagne)}
+.gallery-controls button{border:1px solid rgba(229,195,120,.55);background:transparent;color:inherit;width:38px;height:38px;font-size:16px;transition:background .2s,color .2s}
+.gallery-controls button:hover{background:var(--champagne);color:var(--plum)}
+.gallery-controls>span{font-size:9px;letter-spacing:.12em;min-width:50px;text-align:center}
+.gallery-controls>span i{font-style:normal;opacity:.55;padding:0 3px}
+.gallery-controls .gallery-pause{width:auto;padding:0 12px;font-size:8px;letter-spacing:.08em;text-transform:uppercase}
+.course-detail-image.salon-nail-image img{object-position:center top}
+@keyframes gentleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes galleryReveal{from{opacity:.35;transform:scale(1.035)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.motion-ready,.floating-enquire{opacity:1;transform:none;animation:none;transition:none}.course-card,.gallery-item,.shop-card{transition:none}.gallery-item img{animation:none}}
+@media(max-width:680px){.logo-crop{width:45px;height:50px}.brand-logo{width:132px;height:132px;left:-43px;top:-25px}.nav-menu summary{display:none!important}.menu-toggle{display:flex;width:36px;height:36px;border:0;background:transparent;flex-direction:column;align-items:center;justify-content:center;gap:5px}.menu-toggle i{width:21px;height:1px;background:var(--plum)}.nav-menu nav{display:none;position:absolute;top:66px;left:0;right:0;background:var(--paper);padding:16px 6% 24px;box-shadow:0 15px 18px rgba(42,14,26,.08);align-items:stretch;gap:5px}.nav-menu nav.open{display:flex;flex-direction:column}.nav-menu nav a{font-size:10px;padding:13px 0}.nav-menu nav .register-link{justify-content:space-between;padding:13px;margin-top:8px}.floating-actions{right:13px;bottom:13px}.floating-enquire,.floating-top{height:43px}.floating-top{width:43px}.floating-enquire{padding:0 13px}.hair-course-images{height:300px}.hair-course-images img{height:300px}}

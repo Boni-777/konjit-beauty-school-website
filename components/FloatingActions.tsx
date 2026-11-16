@@ -1,0 +1,3 @@
+'use client';
+import Link from 'next/link';import {useEffect,useState} from 'react';import {ArrowUp,MessageCircle} from 'lucide-react';
+export default function FloatingActions(){const [visible,setVisible]=useState(false);useEffect(()=>{const update=()=>setVisible(window.scrollY>420);update();window.addEventListener('scroll',update,{passive:true});return()=>window.removeEventListener('scroll',update)},[]);return <div className="floating-actions"><Link className="floating-enquire" href="/register" aria-label="Enquire about registering"><MessageCircle size={17}/><span>Enquire</span></Link>{visible&&<button className="floating-top" type="button" aria-label="Back to top" onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}><ArrowUp size={17}/></button>}</div>}

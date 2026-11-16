@@ -1,0 +1,3 @@
+import type {Metadata} from 'next';import Link from 'next/link';import ShowcaseGallery from '@/components/ShowcaseGallery';
+export const metadata:Metadata={title:'Showcase'};
+export default function Showcase(){return <main><section className="page-intro"><span className="eyebrow">THE VISUAL JOURNAL</span><h1>Inspiration, practice,<br/><i>and a point of view.</i></h1><p>A visual journal of Ethiopian beauty, color, hair, and artistry.</p></section><ShowcaseGallery/><section className="simple-cta"><p>Ready to begin your own creative journey?</p><Link href="/register">Explore registration ↗</Link></section></main>}
